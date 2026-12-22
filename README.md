@@ -1,6 +1,8 @@
 # Hi, I'm Alana 👋
-I'm a data analyst based out of Toronto.
+Computer science and linguistics double major at the University of Toronto. Before that, a data analyst in e-commerce, business intelligence and loss prevention.
 
-## Technologies & Tools:
-![Python](https://img.shields.io/badge/Python-4f4f4f?style=flat-square&logo=python&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-4f4f4f?style=flat-square&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4f4f4f.svg?style=flat-square&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-4f4f4f.svg?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-4f4f4f.svg?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-4f4f4f.svg?style=flat-square&logo=scikit-learn&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-4f4f4f.svg?style=flat-square&logo=scipy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-4f4f4f.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-4f4f4f.svg?style=flat-square&logo=Keras&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-4f4f4f.svg?style=flat-square&logo=plotly&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-4f4f4f.svg?style=flat-square&logo=latex&logoColor=white) 
+I like building software for the same reason I like making things by hand, and I'm most curious about where language and computing meet.
+
+Open to software internships for summer 2027.
+
+[hello@alanawatson.com](mailto:hello@alanawatson.com) · [LinkedIn](https://www.linkedin.com/in/alanawatson/)
